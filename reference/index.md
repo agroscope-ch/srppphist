@@ -17,6 +17,8 @@
   : Table of substance names extracted from all years starting 2011
 - [`srppp_products`](https://agroscope-ch.github.io/srppphist/reference/srppp_products.md)
   : Table of products extracted from all years starting 2011
+- [`srppp_product_categories`](https://agroscope-ch.github.io/srppphist/reference/srppp_product_categories.md)
+  : Table of product categories for each P-Number
 - [`srppp_compositions`](https://agroscope-ch.github.io/srppphist/reference/srppp_compositions.md)
   : Table of the latest product compositions
 - [`srppp_ingredients`](https://agroscope-ch.github.io/srppphist/reference/srppp_ingredients.md)

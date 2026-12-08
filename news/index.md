@@ -1,5 +1,10 @@
 # Changelog
 
+## version 2.0.4
+
+- Add `srppp_product_categories`, containing short forms of the product
+  categories (e.g. F, H, I, ZR)
+
 ## version 2.0.3
 
 - Read in the XML data with current `srppp`, in order to avoid that

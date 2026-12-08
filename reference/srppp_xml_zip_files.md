@@ -423,4 +423,10 @@ print(srppp_xml_zip_files)
 #> "2026/Daten Pflanzenschutzmittelverzeichnis_2026-07-07.zip" 
 #>                                                  2026-08-07 
 #> "2026/Daten Pflanzenschutzmittelverzeichnis_2026-08-07.zip" 
+#>                                                  2026-09-01 
+#> "2026/Daten Pflanzenschutzmittelverzeichnis_2026-09-01.zip" 
+#>                                                  2026-10-06 
+#> "2026/Daten Pflanzenschutzmittelverzeichnis_2026-10-06.zip" 
+#>                                                  2026-11-02 
+#> "2026/Daten Pflanzenschutzmittelverzeichnis_2026-11-02.zip" 
 ```
