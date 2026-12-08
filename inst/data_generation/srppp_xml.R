@@ -178,6 +178,8 @@ parallel_imports <- bind_rows(lapply(srppp_list,
 # When adding a new year we need to install srppphist
 # after creating the new srppp_list object, in order
 # to make it available to `product_categories`
+
+# Combine products and parallel imports
 srppp_products <- rbind(products, parallel_imports) |>
   group_by(pNbr, wNbr, chNbr, name) |>
   summarise(
@@ -194,6 +196,49 @@ srppp_products <- rbind(products, parallel_imports) |>
 
 save(srppp_products,
   file = here("data/srppp_products.rda"), compress = "xz")
+
+# Create table containing product categories for each P-Number in short form
+srppp_product_categories <- srppphist::srppp_products |>
+  select(pNbr, categories_de) |>
+  group_by(pNbr) |>
+  summarise(
+    categories_de = categories_de |>
+      strsplit(", ") |>
+      unlist() |>
+      unique() |>
+      paste(collapse = ", ")
+  ) |>
+  ungroup() |> 
+
+  # Create main_category_1 and main_category_2
+  dplyr::rowwise() |>
+  dplyr::mutate(
+    main_category_1 = dplyr::case_when(
+      any(grepl("Herbizid", categories_de)) ~ "H",
+      any(grepl("Fungizid", categories_de)) ~ "F",
+      any(grepl("Insektizid", categories_de)) ~ "I",
+      TRUE ~ "ZR"
+    ),
+
+    main_category_2 = dplyr::case_when(
+      any(grepl("Organismen", categories_de)) ~ "O",
+      any(grepl("Herbizid", categories_de)) ~ "H",
+      any(grepl("Fungizid", categories_de)) ~ "F",
+      any(grepl("Insektizid", categories_de)) ~ "I",
+      any(grepl("Saatbeizmittel", categories_de)) ~ "S",
+      any(
+        grepl("Regulator", categories_de) |
+          grepl("Phytoregulator", categories_de)
+      ) ~ "PGR",
+      any(grepl("Akarizid", categories_de)) ~ "A",
+      any(grepl("Molluskizid", categories_de)) ~ "M",
+      any(grepl("Bakterizid", categories_de)) ~ "B",
+      TRUE ~ "ZR"
+    )
+  )
+
+save(srppp_product_categories,
+  file = here("data/srppp_product_categories.rda"), compress = "xz")
 
 # Create a table with all product compositions over all years
 srppp_ingredients <- bind_rows(lapply(srppp_list,

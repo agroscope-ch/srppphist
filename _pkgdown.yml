@@ -15,6 +15,7 @@ reference:
       - srppp_substances
       - srppp_substances_merged
       - srppp_products
+      - srppp_product_categories
       - srppp_compositions
       - srppp_ingredients
       - srppp_pests

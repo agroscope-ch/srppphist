@@ -1,3 +1,7 @@
+## version 2.0.4
+
+- Add `srppp_product_categories`, containing short forms of the product categories (e.g. F, H, I, ZR)
+
 ## version 2.0.3
 
 - Read in the XML data with current `srppp`, in order to avoid that octabenzone shows up in the list of active ingredients due to an error in the XML file from 2018. Also, we now drop the grouping in `srppp_ingredients` and avoid falsely excluded ingredients that were dropped by the unsafe coded that was introduced to remove duplicated ingredients. Also, trailing (and leading) whitespace is now removed from product names like "Fruitone ".

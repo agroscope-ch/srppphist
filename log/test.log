@@ -1,10 +1,10 @@
 ℹ Testing srppphist
 ✔ | F W  S  OK | Context
-✔ |          5 | alternative_products [15.5s]
-✔ |         10 | srppp_dm [36.5s]
+✔ |          5 | alternative_products [11.8s]
+✔ |          6 | srppp_dm [26.4s]
 ✔ |          3 | srppp_xml_product_use_not_authorized
 
 ══ Results ═════════════════════════════════════════════════════════════════════
-Duration: 52.0 s
+Duration: 38.4 s
 
-[ FAIL 0 | WARN 0 | SKIP 0 | PASS 18 ]
+[ FAIL 0 | WARN 0 | SKIP 0 | PASS 14 ]

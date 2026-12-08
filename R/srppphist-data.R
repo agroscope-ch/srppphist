@@ -260,6 +260,24 @@
 #' print(srppp_products[1:7], n = Inf)
 "srppp_products"
 
+#' Table of product categories for each P-Number
+#'
+#' @docType data
+#' @format A [tibble] containing all P-Numbers in column `pNbr`, all associated
+#' srppp product categories in German in column `categories_de`, and
+#' columns `main_category_1` and `main_category_2`. The categories in
+#' `main_category_1` are H (herbicides), F (fungicides), I (insecticides) and
+#' ZR (other). In `main_category_2` additional possible categories are O
+#' (living organisms), S (seed dressings), PGR (plant growth regulators), A
+#' (acaricides), M (molluscicides) and B (bactericides).
+#'
+#' If several categories are listed in categories_de, the main category is
+#' defined by the first present category based on the order given above.
+#'
+#' @examples
+#' print(srppp_product_categories, n = Inf)
+"srppp_product_categories"
+
 #' Table of pesticide targets ("pests") extracted from all years starting 2011
 #'
 #' @docType data
