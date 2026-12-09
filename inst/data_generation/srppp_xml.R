@@ -252,8 +252,11 @@ srppp_ingredients <- bind_rows(lapply(srppp_list,
 save(srppp_ingredients,
   file = here("data/srppp_ingredients.rda"), compress = "xz")
 
-# Select only one, namely the latest available composition for each product
+# Select only one, namely the latest available composition for each product, excluding parallel imports
+# as they are sometimes still present even if the reference product is not there any more, leading
+# to empty compositions. This affects P-Numbers 7738, 8332 and 9033
 srppp_compositions <- srppp_products |>
+  filter(!is.na(wNbr)) |>  # Exclude parallel imports
   group_by(pNbr) |>
   summarise(latest = max(latest), .groups = "drop") |>  # latest occurrence of pNbr
   select(pNbr, latest)  |>
