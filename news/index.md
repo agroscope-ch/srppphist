@@ -1,5 +1,11 @@
 # Changelog
 
+## version 2.0.5
+
+- Avoid empty compositions for P-Numbers 7738, 8332 and 9033 in
+  `srppp_compositions` by excluding parallel imports when generating the
+  table
+
 ## version 2.0.4
 
 - Add `srppp_product_categories`, containing short forms of the product

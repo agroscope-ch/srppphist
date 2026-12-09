@@ -97,6 +97,10 @@ different_ais |>
 |  |  | 2013 | 2026 | I-3626 |
 |  | Metribuzin, Prosulfocarb | 2018 | 2026 | F-6041 |
 |  |  | 2024 | 2026 | D-6532 |
+| Ariane C | Clopyralid, Florasulam, Fluroxypyr | 2013 | 2024 | W-6852 |
+|  |  | 2014 | 2024 | W-6852-1 |
+|  | Clopyralid, Florasulam, Fluroxypyr-meptyl | 2022 | 2026 | W-7430 |
+|  |  | 2022 | 2026 | W-7430-1 |
 | Arlit | Amidosulfuron, Isoproturon | 2011 | 2011 | W-5246 |
 |  | Chlorotoluron | 2019 | 2026 | W-6673-2 |
 |  |  | 2022 | 2026 | W-7448-1 |
@@ -123,6 +127,8 @@ different_ais |>
 |  | Cypermethrin, Glutaraldehyd | 2022 | 2026 | W-7408-1 |
 | Capito Winterspritzmittel | Mineralöl / Petroleum oils | 2011 | 2013 | W-5584 |
 |  | Paraffinöl | 2013 | 2026 | W-1526-1 |
+| Columbus | Clopyralid, Florasulam, Fluroxypyr | 2022 | 2026 | D-6893 |
+|  | Clopyralid, Florasulam, Fluroxypyr-meptyl | 2025 | 2025 | D-6893 |
 | Contreverse | Chlormequat (Chlorcholinchlorid) (CCC) | 2015 | 2017 | F-5213 |
 |  |  | 2018 | 2018 | F-5213 |
 |  | Chlormequatchlorid | 2019 | 2026 | F-5213 |
